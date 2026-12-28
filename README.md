@@ -1,4 +1,4 @@
-# PokéTale 지도 이용 조건
+# Poke-Region-Maps 이용 조건
 
 © 2026 marv435624q. 모든 권리 보유.
 
@@ -43,7 +43,7 @@
 
 ---
 
-# PokéTale Maps: Terms of Use
+# Poke-Region-Maps: Terms of Use
 
 © 2026 marv435624q. All rights reserved.
 
